@@ -1,9 +1,4 @@
-<table align="center" width="100%">
-<tr>
-<td width="14%" align="center" valign="middle"><img width="110" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/banner-bust.svg?v=4" alt=""/></td>
-<td width="86%" align="center" valign="middle"><img width="100%" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/profile-3d-contrib/profile-platinum.svg" alt="3D GitHub contribution graph"/></td>
-</tr>
-</table>
+<p align="center"><img width="100%" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/profile-3d-contrib/profile-platinum.svg" alt="3D GitHub contribution graph"/></p>
 
 <h1 align="center">Aryan Nagar</h1>
 
@@ -20,36 +15,46 @@
 
 ## 🎯 About Me
 
+<table width="100%">
+<tr>
+<td valign="top">
+
 ```typescript
 const aryan = {
     name:     "Aryan Nagar",
-    focus:    "ML and agentic AI systems that show their evidence",
+    focus:    "ML and agentic AI that shows its evidence",
     study:    "B.Tech CSE '27 @ GIT Jaipur",
     location: "Jaipur, Rajasthan, India",
 
     shipped: [
-        "Synarq    - evidence-graded data science engine, 5 grades, 6 checks, 2,000+ tests",
-        "FraudLens - explainable scam detection, 7x fraud-rate lift"
+        "Synarq    - evidence-graded data science engine",
+        "FraudLens - explainable scam detection, 7x lift"
     ],
 
     experience: [
-        "Agentic AI Intern @ Grras Solutions, May-Jul 2026",
-        "Data Analyst Intern @ Rama Innovation, Apr-Jul 2025"
+        "Agentic AI Intern @ Grras Solutions, 2026",
+        "Data Analyst Intern @ Rama Innovation, 2025"
     ],
 
-    certified: "Machine Learning Specialization (Stanford Online x DeepLearning.AI)",
-    learning:  "Unsupervised Learning, Recommenders, Reinforcement Learning",
+    certified: "ML Specialization (Stanford x DeepLearning.AI)",
+    learning:  "Unsupervised, Recommenders, Reinforcement Learning",
 
     stack: {
         languages: ["Python", "SQL", "TypeScript", "C++", "Bash"],
-        ml:        ["Scikit-learn", "XGBoost", "PyTorch", "SHAP", "LangChain", "MCP"],
+        ml:        ["Scikit-learn", "XGBoost", "PyTorch", "SHAP"],
+        agentic:   ["LangChain", "MCP"],
         data:      ["Pandas", "NumPy", "DuckDB", "Matplotlib"],
-        tools:     ["FastAPI", "REST APIs", "Git", "pytest", "Claude Code", "Vercel"]
+        tools:     ["FastAPI", "Git", "pytest", "Claude Code", "Vercel"]
     },
 
     openTo: "Internship - ML / Data Science / Agentic AI"
 };
 ```
+
+</td>
+<td width="30%" align="center" valign="middle"><img width="270" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/banner-bust.svg?v=5" alt=""/></td>
+</tr>
+</table>
 
 ## ⭐ Featured Projects
 
