@@ -28,22 +28,11 @@
       }
       .fl-mono { font-family:'Courier New',Consolas,monospace; font-size:9.5px; letter-spacing:0.8px; fill:#7d8387; }
       .fl-sans { font-family:'FLSans',Archivo,'Segoe UI',Arial,sans-serif; }
-
-      @keyframes fl-sweep { 0%{ transform:translateX(-620px) } 100%{ transform:translateX(620px) } }
-      @keyframes fl-lift  { 0%,100%{ opacity:.55 } 50%{ opacity:1 } }
-      @keyframes fl-blink { 0%,49%{ opacity:1 } 50%,100%{ opacity:0 } }
-
-      #fl-sweep1 { animation: fl-sweep 6s linear infinite; }
-      .fl-tag  { animation: fl-lift 5s ease-in-out infinite; }
-      #fl-t2 { animation-delay:.6s } #fl-t3 { animation-delay:1.2s }
-      #fl-t4 { animation-delay:1.8s } #fl-t5 { animation-delay:2.4s } #fl-t6 { animation-delay:3s }
-      #fl-cur { animation: fl-blink 1.1s step-end infinite; }
     </style>
   </defs>
 
   <g clip-path="url(#fl-clip)">
     <rect width="520" height="230" fill="#000000"/>
-    <rect id="fl-sweep1" x="-160" y="0" width="160" height="230" fill="url(#fl-scan)"/>
 
     <g class="fl-mono">
       <text class="fl-tag" id="fl-t1" x="20" y="28">TRAINED ON EMSCAD &#183; 17,880 POSTINGS</text>
@@ -57,7 +46,6 @@
 
     <text class="fl-sans" x="260" y="132" text-anchor="middle" font-size="40" font-weight="600"
           letter-spacing="3" fill="url(#fl-ir)">FRAUDLENS</text>
-    <rect id="fl-cur" x="400" y="103" width="4" height="32" fill="url(#fl-ir)"/>
 
     <text class="fl-sans" x="260" y="158" text-anchor="middle" font-size="11.5" fill="#9aa3ad">
       An explainable ML system for job scam detection

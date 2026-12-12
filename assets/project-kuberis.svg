@@ -26,11 +26,7 @@
 
       /* a ruled ledger should sit still - the only motion is the rule being
          drawn under the wordmark, and the caret at the end of the line */
-      @keyframes kb-draw  { 0%{ stroke-dashoffset:250 } 55%,100%{ stroke-dashoffset:0 } }
-      @keyframes kb-blink { 0%,49%{ opacity:1 } 50%,100%{ opacity:0 } }
-
-      #kb-rule { stroke-dasharray:250; animation: kb-draw 7s ease-in-out infinite; }
-      #kb-cur  { animation: kb-blink 1.1s step-end infinite; }
+      #kb-rule { stroke-dasharray:250; }
     </style>
   </defs>
 
@@ -63,7 +59,6 @@
     <text class="kb-mono" x="260" y="170" text-anchor="middle" font-size="9" fill="#E5E4E2">
       AI BUSINESS INTELLIGENCE &#183; READ THE NUMBERS, ASK THE QUESTIONS
     </text>
-    <rect id="kb-cur" x="474" y="120" width="3" height="14" fill="#E5E4E2"/>
   </g>
   <rect x="0.75" y="0.75" width="518.5" height="228.5" rx="15.25" fill="none" stroke="url(#kb-ir)" stroke-width="1.5" stroke-opacity="0.6"/>
 </svg>

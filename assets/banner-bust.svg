@@ -17,13 +17,6 @@
 
     <style>
       /* each piece drifts on its own clock, so the head never reassembles */
-      @keyframes bb-a { 0%,100%{ transform:translateY(-7px) }  50%{ transform:translateY(7px) } }
-      @keyframes bb-b { 0%,100%{ transform:translateY(9px) }  50%{ transform:translateY(-9px) } }
-      @keyframes bb-c { 0%,100%{ transform:translateY(-6px) }  50%{ transform:translateY(6px) } }
-
-      #bb-p1 { animation: bb-a 8s  ease-in-out infinite; }
-      #bb-p2 { animation: bb-b 10s ease-in-out infinite; }
-      #bb-p3 { animation: bb-c 9s  ease-in-out infinite; }
     </style>
   </defs>
 

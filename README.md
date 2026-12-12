@@ -1,11 +1,11 @@
 <table align="center" width="100%">
 <tr>
-<td width="14%" align="center" valign="middle"><img width="110" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/banner-bust.svg?v=3" alt=""/></td>
+<td width="14%" align="center" valign="middle"><img width="110" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/banner-bust.svg?v=4" alt=""/></td>
 <td width="86%" align="center" valign="middle"><img width="100%" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/profile-3d-contrib/profile-platinum.svg" alt="3D GitHub contribution graph"/></td>
 </tr>
 </table>
 
-<div align="center"><img width="100%" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/header.svg?v=2" alt="Aryan Nagar"/></div>
+<h1 align="center">Aryan Nagar</h1>
 
 <p align="center">
   Final-year B.Tech CSE @ GIT Jaipur · Explainable ML &amp; agentic AI systems<br/>
@@ -58,7 +58,7 @@ const aryan = {
 
 <td width="50%" align="center">
   <a href="https://github.com/WnagarAryan/FraudLens-Project-Showcase">
-    <img width="100%" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/project-fraudlens.svg?v=2" alt="FraudLens"/></a>
+    <img width="100%" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/project-fraudlens.svg?v=3" alt="FraudLens"/></a>
   <br><br>
   <sub>Explainable ML for job-scam detection. Benchmarked 5 algorithms with SMOTE over 17,880
   postings and selected LinearSVC on Fake-class F1; SHAP plus a LangChain/Groq layer explains
@@ -71,7 +71,7 @@ const aryan = {
 
 <td width="50%" align="center">
   <a href="https://github.com/WnagarAryan/Kuberis">
-    <img width="100%" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/project-kuberis.svg?v=2" alt="Kuberis"/></a>
+    <img width="100%" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/project-kuberis.svg?v=3" alt="Kuberis"/></a>
   <br><br>
   <sub>Auto-classifies any uploaded CSV or Excel file and computes 10+ KPIs, then answers 8+
   types of natural-language question through an insights engine on Groq Llama 3.3 70B.
