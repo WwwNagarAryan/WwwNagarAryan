@@ -1,4 +1,11 @@
-<div align="center"><img width="110" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/banner-bust.svg?v=3" alt=""/><img width="100%" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/header.svg?v=2" alt="Aryan Nagar"/></div>
+<table align="center" width="100%">
+<tr>
+<td width="14%" align="center" valign="middle"><img width="110" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/banner-bust.svg?v=3" alt=""/></td>
+<td width="86%" align="center" valign="middle"><img width="100%" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/profile-3d-contrib/profile-platinum.svg" alt="3D GitHub contribution graph"/></td>
+</tr>
+</table>
+
+<div align="center"><img width="100%" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/header.svg?v=2" alt="Aryan Nagar"/></div>
 
 <p align="center">
   Final-year B.Tech CSE @ GIT Jaipur · Explainable ML &amp; agentic AI systems<br/>

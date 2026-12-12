@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-platinum.svg",
+  "backgroundColor": "#000000",
+  "foregroundColor": "#E5E4E2",
+  "strongColor": "#F5F5F3",
+  "weakColor": "#8C8B88",
+  "radarColor": "#E5E4E2",
+  "growingAnimation": true,
+  "contribColors": [
+    "#1c1d20",
+    "#55565a",
+    "#8C8B88",
+    "#BDBCB9",
+    "#F5F5F3"
+  ]
+}
