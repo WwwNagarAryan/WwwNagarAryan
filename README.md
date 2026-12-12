@@ -56,6 +56,22 @@ const aryan = {
 </tr>
 </table>
 
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-E5E4E2?style=for-the-badge&logo=python&logoColor=16171A&labelColor=E5E4E2"/>
+  <img src="https://img.shields.io/badge/PyTorch-E5E4E2?style=for-the-badge&logo=pytorch&logoColor=16171A&labelColor=E5E4E2"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-E5E4E2?style=for-the-badge&logo=scikit-learn&logoColor=16171A&labelColor=E5E4E2"/>
+  <img src="https://img.shields.io/badge/XGBoost-E5E4E2?style=for-the-badge&logoColor=16171A&labelColor=E5E4E2"/>
+  <img src="https://img.shields.io/badge/SHAP-E5E4E2?style=for-the-badge&logoColor=16171A&labelColor=E5E4E2"/>
+  <img src="https://img.shields.io/badge/LangChain-E5E4E2?style=for-the-badge&logo=langchain&logoColor=16171A&labelColor=E5E4E2"/>
+  <img src="https://img.shields.io/badge/FastAPI-E5E4E2?style=for-the-badge&logo=fastapi&logoColor=16171A&labelColor=E5E4E2"/>
+  <img src="https://img.shields.io/badge/Pandas-E5E4E2?style=for-the-badge&logo=pandas&logoColor=16171A&labelColor=E5E4E2"/>
+  <img src="https://img.shields.io/badge/NumPy-E5E4E2?style=for-the-badge&logo=numpy&logoColor=16171A&labelColor=E5E4E2"/>
+  <img src="https://img.shields.io/badge/SQL-E5E4E2?style=for-the-badge&logo=postgresql&logoColor=16171A&labelColor=E5E4E2"/>
+  <img src="https://img.shields.io/badge/Git-E5E4E2?style=for-the-badge&logo=git&logoColor=16171A&labelColor=E5E4E2"/>
+</p>
+
 ## ⭐ Featured Projects
 
 <table align="center">
@@ -88,22 +104,6 @@ const aryan = {
 
 </tr>
 </table>
-
-## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-E5E4E2?style=for-the-badge&logo=python&logoColor=16171A&labelColor=E5E4E2"/>
-  <img src="https://img.shields.io/badge/PyTorch-E5E4E2?style=for-the-badge&logo=pytorch&logoColor=16171A&labelColor=E5E4E2"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-E5E4E2?style=for-the-badge&logo=scikit-learn&logoColor=16171A&labelColor=E5E4E2"/>
-  <img src="https://img.shields.io/badge/XGBoost-E5E4E2?style=for-the-badge&logoColor=16171A&labelColor=E5E4E2"/>
-  <img src="https://img.shields.io/badge/SHAP-E5E4E2?style=for-the-badge&logoColor=16171A&labelColor=E5E4E2"/>
-  <img src="https://img.shields.io/badge/LangChain-E5E4E2?style=for-the-badge&logo=langchain&logoColor=16171A&labelColor=E5E4E2"/>
-  <img src="https://img.shields.io/badge/FastAPI-E5E4E2?style=for-the-badge&logo=fastapi&logoColor=16171A&labelColor=E5E4E2"/>
-  <img src="https://img.shields.io/badge/Pandas-E5E4E2?style=for-the-badge&logo=pandas&logoColor=16171A&labelColor=E5E4E2"/>
-  <img src="https://img.shields.io/badge/NumPy-E5E4E2?style=for-the-badge&logo=numpy&logoColor=16171A&labelColor=E5E4E2"/>
-  <img src="https://img.shields.io/badge/SQL-E5E4E2?style=for-the-badge&logo=postgresql&logoColor=16171A&labelColor=E5E4E2"/>
-  <img src="https://img.shields.io/badge/Git-E5E4E2?style=for-the-badge&logo=git&logoColor=16171A&labelColor=E5E4E2"/>
-</p>
 
 ## ⌘ Commit Activity
 
