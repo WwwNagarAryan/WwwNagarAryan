@@ -1,4 +1,4 @@
-<div align="center"><img width="340" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/banner-bust.svg" alt=""/><img width="100%" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/header.svg" alt="Aryan Nagar"/></div>
+<div align="center"><img width="340" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/banner-bust.svg?v=2" alt=""/><img width="100%" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/header.svg?v=2" alt="Aryan Nagar"/></div>
 
 <p align="center">
   Final-year B.Tech CSE @ GIT Jaipur · Explainable ML &amp; agentic AI systems<br/>
@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aryan-nagar-aa870a290/"><img height="42" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/btn-linkedin.svg" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/aryan-nagar-aa870a290/"><img height="42" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/btn-linkedin.svg?v=2" alt="LinkedIn"/></a>
   &nbsp;
-  <a href="mailto:nagar.aaryan04@gmail.com"><img height="42" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/btn-gmail.svg" alt="Email"/></a>
+  <a href="mailto:nagar.aaryan04@gmail.com"><img height="42" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/btn-gmail.svg?v=2" alt="Email"/></a>
 </p>
 
 ## 🎯 About Me
@@ -51,27 +51,27 @@ const aryan = {
 
 <td width="50%" align="center">
   <a href="https://github.com/WnagarAryan/FraudLens-Project-Showcase">
-    <img width="100%" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/project-fraudlens.svg" alt="FraudLens"/></a>
+    <img width="100%" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/project-fraudlens.svg?v=2" alt="FraudLens"/></a>
   <br><br>
   <sub>Explainable ML for job-scam detection. Benchmarked 5 algorithms with SMOTE over 17,880
   postings and selected LinearSVC on Fake-class F1; SHAP plus a LangChain/Groq layer explains
   every verdict in plain English, backed by live company verification.
   <b>7&times; fraud-rate lift - 34.2% against a 4.8% baseline.</b></sub>
   <br><br>
-  <a href="https://fraudlens-project-showcase.onrender.com"><img height="40" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/btn-demo.svg" alt="Live demo"/></a>
-  <a href="https://github.com/WnagarAryan/FraudLens-Project-Showcase"><img height="40" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/btn-code.svg" alt="Code"/></a>
+  <a href="https://fraudlens-project-showcase.onrender.com"><img height="40" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/btn-demo.svg?v=2" alt="Live demo"/></a>
+  <a href="https://github.com/WnagarAryan/FraudLens-Project-Showcase"><img height="40" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/btn-code.svg?v=2" alt="Code"/></a>
 </td>
 
 <td width="50%" align="center">
   <a href="https://github.com/WnagarAryan/Kuberis">
-    <img width="100%" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/project-kuberis.svg" alt="Kuberis"/></a>
+    <img width="100%" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/project-kuberis.svg?v=2" alt="Kuberis"/></a>
   <br><br>
   <sub>Auto-classifies any uploaded CSV or Excel file and computes 10+ KPIs, then answers 8+
   types of natural-language question through an insights engine on Groq Llama 3.3 70B.
   FastAPI backend, custom JS frontend - no dashboard framework boilerplate.</sub>
   <br><br>
-  <a href="https://kuberis-ai-business-intelligence-agent.onrender.com/"><img height="40" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/btn-demo.svg" alt="Live demo"/></a>
-  <a href="https://github.com/WnagarAryan/Kuberis"><img height="40" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/btn-code.svg" alt="Code"/></a>
+  <a href="https://kuberis-ai-business-intelligence-agent.onrender.com/"><img height="40" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/btn-demo.svg?v=2" alt="Live demo"/></a>
+  <a href="https://github.com/WnagarAryan/Kuberis"><img height="40" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/btn-code.svg?v=2" alt="Code"/></a>
 </td>
 
 </tr>
