@@ -15,10 +15,6 @@
 
 ## 🎯 About Me
 
-<table width="100%">
-<tr>
-<td valign="top">
-
 ```typescript
 const aryan = {
     name:     "Aryan Nagar",
@@ -50,11 +46,6 @@ const aryan = {
     openTo: "Internship - ML / Data Science / Agentic AI"
 };
 ```
-
-</td>
-<td width="30%" align="center" valign="middle"><img width="270" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/banner-bust.svg?v=5" alt=""/></td>
-</tr>
-</table>
 
 ## 🛠️ Tech Stack
 
