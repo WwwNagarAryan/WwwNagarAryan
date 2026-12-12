@@ -2,23 +2,23 @@
   <title>FraudLens</title>
   <defs>
     <linearGradient id="fl-ir" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="520" y2="0">
-      <stop offset="0%" stop-color="#0A4591">
-        <animate attributeName="stop-color" dur="14s" repeatCount="indefinite" values="#0A4591;#006EB4;#4FA3C7;#85C7C6;#4FA3C7;#006EB4;#0A4591"/>
+      <stop offset="0%" stop-color="#9C9B98">
+        
       </stop>
-      <stop offset="33%" stop-color="#006EB4">
-        <animate attributeName="stop-color" dur="14s" repeatCount="indefinite" values="#006EB4;#4FA3C7;#85C7C6;#4FA3C7;#006EB4;#0A4591;#006EB4"/>
+      <stop offset="33%" stop-color="#BDBCB9">
+        
       </stop>
-      <stop offset="66%" stop-color="#4FA3C7">
-        <animate attributeName="stop-color" dur="14s" repeatCount="indefinite" values="#4FA3C7;#85C7C6;#4FA3C7;#006EB4;#0A4591;#006EB4;#4FA3C7"/>
+      <stop offset="66%" stop-color="#E5E4E2">
+        
       </stop>
-      <stop offset="100%" stop-color="#85C7C6">
-        <animate attributeName="stop-color" dur="14s" repeatCount="indefinite" values="#85C7C6;#4FA3C7;#006EB4;#0A4591;#006EB4;#4FA3C7;#85C7C6"/>
+      <stop offset="100%" stop-color="#F2F1EF">
+        
       </stop>
     </linearGradient>
     <linearGradient id="fl-scan" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%"   stop-color="#4d9eff" stop-opacity="0"/>
-      <stop offset="50%"  stop-color="#4d9eff" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#4d9eff" stop-opacity="0"/>
+      <stop offset="0%"   stop-color="#E5E4E2" stop-opacity="0"/>
+      <stop offset="50%"  stop-color="#E5E4E2" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#E5E4E2" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="fl-clip"><rect width="520" height="230" rx="16"/></clipPath>
     <style>
