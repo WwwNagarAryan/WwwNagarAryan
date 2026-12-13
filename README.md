@@ -17,7 +17,7 @@
 
 ## 🎯 About Me
 
-<p align="center"><img width="100%" src="https://raw.githubusercontent.com/WwwNagarAryan/WwwNagarAryan/main/assets/about-me.webp" alt="About me"/></p>
+<p align="center"><img width="100%" src="https://raw.githubusercontent.com/WwwNagarAryan/WwwNagarAryan/main/assets/about-me.webp?v=2" alt="About me"/></p>
 
 <details>
 <summary>Plain text</summary>
