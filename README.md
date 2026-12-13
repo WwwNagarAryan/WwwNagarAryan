@@ -17,6 +17,11 @@
 
 ## 🎯 About Me
 
+<p align="center"><img width="100%" src="https://raw.githubusercontent.com/WwwNagarAryan/WwwNagarAryan/main/assets/about-me.webp" alt="About me"/></p>
+
+<details>
+<summary>Plain text</summary>
+
 ```typescript
 const aryan = {
     name:     "Aryan Nagar",
@@ -48,6 +53,8 @@ const aryan = {
     openTo: "Internship - ML / Data Science / Agentic AI"
 };
 ```
+
+</details>
 
 ## 🛠️ Tech Stack
 
