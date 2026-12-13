@@ -1,3 +1,5 @@
+<p align="center"><img width="100%" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/assets/github-top.jpg" alt="Top banner"/></p>
+
 <p align="center"><img width="100%" src="https://raw.githubusercontent.com/WnagarAryan/WnagarAryan/main/profile-3d-contrib/profile-platinum.svg" alt="3D GitHub contribution graph"/></p>
 
 <h1 align="center">Aryan Nagar</h1>
