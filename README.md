@@ -25,14 +25,14 @@
 </picture><br/>
 <img width="100%" src="assets/collage/mosaic6-v11.webp" alt=""/><br/>
 <p align="center">
-  <img height="200" src="https://github-readme-stats-two-beta-28.vercel.app/api?username=WwwNagarAryan&show_icons=true&theme=tokyonight&bg_color=000000&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true"/>
-  <img height="200" src="https://streak-stats.demolab.com/?user=WwwNagarAryan&theme=tokyonight&background=000000&hide_border=true"/>
+  <img width="48%" src="https://github-readme-stats-two-beta-28.vercel.app/api?username=WwwNagarAryan&show_icons=true&theme=tokyonight&bg_color=000000&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true"/>
+  <img width="50%" src="https://streak-stats.demolab.com/?user=WwwNagarAryan&theme=tokyonight&background=000000&hide_border=true"/>
 </p>
 
 <img width="100%" src="assets/collage/mosaic7-v8.webp" alt=""/><br/>
 <p align="center">
-  <img height="260" src="https://github-readme-stats-two-beta-28.vercel.app/api/top-langs/?username=WwwNagarAryan&layout=compact&theme=tokyonight&bg_color=000000&hide_border=true&langs_count=8"/>
-  <img height="260" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WwwNagarAryan&theme=github_dark"/>
+  <img width="54%" src="https://github-readme-stats-two-beta-28.vercel.app/api/top-langs/?username=WwwNagarAryan&layout=compact&theme=tokyonight&bg_color=000000&hide_border=true&langs_count=8"/>
+  <img width="43%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WwwNagarAryan&theme=github_dark"/>
 </p>
 
 <img width="100%" src="assets/collage/mosaic5-v9.webp" alt=""/><br/>
