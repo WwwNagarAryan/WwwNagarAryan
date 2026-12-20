@@ -7,6 +7,10 @@
 <img width="100%" src="assets/collage/mosaicB-v5.webp" alt=""/><br/>
 <img width="100%" src="assets/collage/mosaic1-v5.webp" alt=""/><br/>
 <img width="100%" src="assets/collage/mosaic2-v7.webp" alt=""/><br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WwwNagarAryan/WwwNagarAryan/output-pacman/pacman-contribution-graph-dark.svg"/>
+  <img width="100%" alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/WwwNagarAryan/WwwNagarAryan/output-pacman/pacman-contribution-graph.svg"/>
+</picture><br/>
 <img width="100%" src="assets/collage/mosaic3-v9.webp" alt=""/><br/>
 <img width="100%" src="assets/collage/mosaic4-v5.webp" alt=""/><br/>
 <img width="100%" src="assets/collage/mosaic5-v9.webp" alt=""/><br/>
