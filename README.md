@@ -19,7 +19,6 @@
 </picture><br/>
 <img width="100%" src="assets/collage/mosaic3-v9.webp" alt=""/><br/>
 <img width="100%" src="assets/collage/mosaic4-v5.webp" alt=""/><br/>
-<img width="100%" src="assets/collage/mosaic5-v9.webp" alt=""/><br/>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WwwNagarAryan/WwwNagarAryan/output-snake/github-snake-dark.svg"/>
   <img width="100%" alt="Snake contribution graph" src="https://raw.githubusercontent.com/WwwNagarAryan/WwwNagarAryan/output-snake/github-snake.svg"/>
@@ -30,15 +29,16 @@
   <img width="49%" src="https://streak-stats.demolab.com/?user=WwwNagarAryan&theme=tokyonight&background=000000&hide_border=true"/>
 </p>
 
+<img width="100%" src="assets/collage/mosaic7-v8.webp" alt=""/><br/>
 <p align="center">
   <img width="49%" src="https://github-readme-stats-two-beta-28.vercel.app/api/top-langs/?username=WwwNagarAryan&layout=compact&theme=tokyonight&bg_color=000000&hide_border=true&langs_count=8"/>
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WwwNagarAryan&theme=github_dark"/>
 </p>
 
+<img width="100%" src="assets/collage/mosaic5-v9.webp" alt=""/><br/>
 <p align="center">
   <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WwwNagarAryan&theme=github_dark"/>
 </p>
 
-<img width="100%" src="assets/collage/mosaic7-v8.webp" alt=""/><br/>
 
 </div>
