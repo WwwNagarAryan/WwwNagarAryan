@@ -40,7 +40,7 @@
 </p>
 
 <p align="center">
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=WwwNagarAryan&theme=github_dark&utcOffset=5.5"/>
+  <img width="98%" alt="Commits per hour" src="assets/commits-per-hour.svg"/>
 </p>
 
 <img width="100%" src="assets/collage/mosaic7-v8.webp" alt=""/><br/>
