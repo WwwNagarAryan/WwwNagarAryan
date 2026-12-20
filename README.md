@@ -1,8 +1,8 @@
 <div align="center">
 
 <img width="100%" src="assets/collage/top.jpg" alt=""/><br/>
-<img width="100%" src="assets/collage/mosaic0-v3.webp" alt=""/><br/>
-<img width="100%" src="assets/collage/banner-wide.jpg" alt=""/><br/>
+<img width="100%" src="assets/collage/mosaic0-v4.webp" alt=""/><br/>
+<img width="100%" src="assets/collage/banner-wide-v2.jpg" alt=""/><br/>
 <img width="100%" src="assets/collage/mosaic1-v3.webp" alt=""/><br/>
 <img width="100%" src="assets/collage/mosaic2-v3.webp" alt=""/><br/>
 <img width="100%" src="assets/collage/mosaic3-v3.webp" alt=""/><br/>
