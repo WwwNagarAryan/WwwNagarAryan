@@ -1,17 +1,17 @@
 {
   "type": "normal",
-  "fileName": "profile-platinum.svg",
-  "backgroundColor": "#000000",
-  "foregroundColor": "#E5E4E2",
-  "strongColor": "#F5F5F3",
-  "weakColor": "#8C8B88",
-  "radarColor": "#E5E4E2",
+  "fileName": "profile-sage.svg",
+  "backgroundColor": "#a3a68b",
+  "foregroundColor": "#25251f",
+  "strongColor": "#12120e",
+  "weakColor": "#5b5d49",
+  "radarColor": "#25251f",
   "growingAnimation": true,
   "contribColors": [
-    "#1c1d20",
-    "#55565a",
-    "#8C8B88",
-    "#BDBCB9",
-    "#F5F5F3"
+    "#8d9174",
+    "#6f735c",
+    "#4f523f",
+    "#33352a",
+    "#1a1a15"
   ]
 }
