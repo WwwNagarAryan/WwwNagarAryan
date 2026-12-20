@@ -24,16 +24,20 @@
   <img width="100%" alt="Snake contribution graph" src="https://raw.githubusercontent.com/WwwNagarAryan/WwwNagarAryan/output-snake/github-snake.svg"/>
 </picture><br/>
 <img width="100%" src="assets/collage/mosaic6-v11.webp" alt=""/><br/>
-<p align="center">
-  <img width="48%" src="https://github-readme-stats-two-beta-28.vercel.app/api?username=WwwNagarAryan&show_icons=true&theme=tokyonight&bg_color=000000&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true"/>
-  <img width="50%" src="https://streak-stats.demolab.com/?user=WwwNagarAryan&theme=tokyonight&background=000000&hide_border=true"/>
-</p>
+<table width="100%" cellspacing="0" cellpadding="0" border="0">
+<tr>
+<td width="49%" valign="middle"><img width="100%" src="https://github-readme-stats-two-beta-28.vercel.app/api?username=WwwNagarAryan&show_icons=true&theme=tokyonight&bg_color=000000&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true"/></td>
+<td width="51%" valign="middle"><img width="100%" src="https://streak-stats.demolab.com/?user=WwwNagarAryan&theme=tokyonight&background=000000&hide_border=true"/></td>
+</tr>
+</table>
 
 <img width="100%" src="assets/collage/mosaic7-v8.webp" alt=""/><br/>
-<p align="center">
-  <img width="54%" src="https://github-readme-stats-two-beta-28.vercel.app/api/top-langs/?username=WwwNagarAryan&layout=compact&theme=tokyonight&bg_color=000000&hide_border=true&langs_count=8"/>
-  <img width="43%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WwwNagarAryan&theme=github_dark"/>
-</p>
+<table width="100%" cellspacing="0" cellpadding="0" border="0">
+<tr>
+<td width="56%" valign="middle"><img width="100%" src="https://github-readme-stats-two-beta-28.vercel.app/api/top-langs/?username=WwwNagarAryan&layout=compact&theme=tokyonight&bg_color=000000&hide_border=true&langs_count=8"/></td>
+<td width="44%" valign="middle"><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WwwNagarAryan&theme=github_dark"/></td>
+</tr>
+</table>
 
 <img width="100%" src="assets/collage/mosaic5-v9.webp" alt=""/><br/>
 <p align="center">
