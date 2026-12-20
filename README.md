@@ -31,7 +31,8 @@
 </p>
 
 <p align="center">
-  <img width="42%" src="https://github-readme-stats-two-beta-28.vercel.app/api/top-langs/?username=WwwNagarAryan&layout=compact&theme=tokyonight&bg_color=000000&hide_border=true&langs_count=8"/>
+  <img width="49%" src="https://github-readme-stats-two-beta-28.vercel.app/api/top-langs/?username=WwwNagarAryan&layout=compact&theme=tokyonight&bg_color=000000&hide_border=true&langs_count=8"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WwwNagarAryan&theme=github_dark"/>
 </p>
 
 <p align="center">
@@ -40,7 +41,6 @@
 
 <p align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=WwwNagarAryan&theme=github_dark&utcOffset=5.5"/>
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WwwNagarAryan&theme=github_dark"/>
 </p>
 
 <img width="100%" src="assets/collage/mosaic7-v8.webp" alt=""/><br/>
