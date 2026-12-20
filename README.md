@@ -39,10 +39,6 @@
   <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WwwNagarAryan&theme=github_dark"/>
 </p>
 
-<p align="center">
-  <img width="98%" alt="Commits per hour" src="assets/commits-per-hour.svg"/>
-</p>
-
 <img width="100%" src="assets/collage/mosaic7-v8.webp" alt=""/><br/>
 
 </div>
