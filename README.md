@@ -7,7 +7,7 @@
 <table>
 <tr>
 <td width="65%" valign="middle"><img width="100%" alt="3D contribution graph" src="profile-3d-contrib/profile-sage.svg"/></td>
-<td width="35%" valign="middle"><img width="100%" alt="" src="assets/side-clip.webp"/></td>
+<td width="35%" valign="middle"><img width="100%" alt="" src="assets/side-card-dark.svg"/></td>
 </tr>
 </table>
 <img width="100%" src="assets/collage/mosaicB-v5.webp" alt=""/><br/>
