@@ -4,7 +4,7 @@
 <img width="100%" src="assets/collage/mosaicA-v10.webp" alt=""/><br/>
 <img width="100%" src="assets/collage/mosaicF-v9.webp" alt=""/><br/>
 <img width="100%" src="assets/collage/banner-wide-v3.jpg" alt=""/><br/>
-<img width="100%" alt="3D contribution graph" src="profile-3d-contrib/profile-sage.svg"/><br/>
+<img width="65%" alt="3D contribution graph" src="profile-3d-contrib/profile-sage.svg"/><br/>
 <img width="100%" src="assets/collage/mosaicB-v5.webp" alt=""/><br/>
 <img width="100%" src="assets/collage/mosaic1-v5.webp" alt=""/><br/>
 <img width="100%" src="assets/collage/mosaic2-v7.webp" alt=""/><br/>
