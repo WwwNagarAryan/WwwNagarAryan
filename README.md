@@ -18,7 +18,7 @@
   <img width="100%" alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/WwwNagarAryan/WwwNagarAryan/output-pacman/pacman-contribution-graph.svg"/>
 </picture><br/>
 <img width="100%" src="assets/collage/mosaic3-v14.webp" alt=""/><br/>
-<img width="100%" src="assets/collage/mosaic4-v10.webp" alt=""/><br/>
+<img width="100%" src="assets/collage/mosaic4-v11.webp" alt=""/><br/>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WwwNagarAryan/WwwNagarAryan/output-snake/github-snake-dark.svg"/>
   <img width="100%" alt="Snake contribution graph" src="https://raw.githubusercontent.com/WwwNagarAryan/WwwNagarAryan/output-snake/github-snake.svg"/>
