@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="assets/collage/top-v6.jpg" alt=""/><br/>
+<img width="100%" src="assets/collage/top-v7.jpg" alt=""/><br/>
 <img width="100%" src="assets/collage/mosaicA-v18.webp" alt=""/><br/>
 <img width="100%" src="assets/collage/mosaicF-v13.webp" alt=""/><br/>
 <img width="100%" src="assets/collage/banner-wide-v8.jpg" alt=""/><br/>
