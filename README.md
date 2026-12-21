@@ -11,7 +11,7 @@
 </tr>
 </table>
 <img width="100%" src="assets/collage/mosaicB-v9.webp" alt=""/><br/>
-<img width="100%" src="assets/collage/mosaic1-v11.webp" alt=""/><br/>
+<img width="100%" src="assets/collage/mosaic1-v12.webp" alt=""/><br/>
 <img width="100%" src="assets/collage/mosaic2-v11.webp" alt=""/><br/>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WwwNagarAryan/WwwNagarAryan/output-pacman/pacman-contribution-graph-dark.svg"/>
