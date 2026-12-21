@@ -1,7 +1,7 @@
 <div align="center">
 
 <img width="100%" src="assets/collage/top.jpg" alt=""/><br/>
-<img width="100%" src="assets/collage/mosaicA-v14.webp" alt=""/><br/>
+<img width="100%" src="assets/collage/mosaicA-v15.webp" alt=""/><br/>
 <img width="100%" src="assets/collage/mosaicF-v10.webp" alt=""/><br/>
 <img width="100%" src="assets/collage/banner-wide-v4.jpg" alt=""/><br/>
 <table>
