@@ -39,7 +39,7 @@
 </tr>
 </table>
 
-<img width="100%" src="assets/collage/mosaic5-v14.webp" alt=""/><br/>
+<img width="100%" src="assets/collage/mosaic5-v15.webp" alt=""/><br/>
 <p align="center">
   <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WwwNagarAryan&theme=github_dark"/>
 </p>
