@@ -1,9 +1,9 @@
 <div align="center">
 
-<img width="100%" src="assets/collage/top-v3.jpg" alt=""/><br/>
+<img width="100%" src="assets/collage/top-v4.jpg" alt=""/><br/>
 <img width="100%" src="assets/collage/mosaicA-v17.webp" alt=""/><br/>
 <img width="100%" src="assets/collage/mosaicF-v12.webp" alt=""/><br/>
-<img width="100%" src="assets/collage/banner-wide-v6.jpg" alt=""/><br/>
+<img width="100%" src="assets/collage/banner-wide-v7.jpg" alt=""/><br/>
 <table>
 <tr>
 <td width="65%" valign="middle"><img width="100%" alt="3D contribution graph" src="profile-3d-contrib/profile-sage.svg"/></td>
