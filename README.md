@@ -23,7 +23,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WwwNagarAryan/WwwNagarAryan/output-snake/github-snake-dark.svg"/>
   <img width="100%" alt="Snake contribution graph" src="https://raw.githubusercontent.com/WwwNagarAryan/WwwNagarAryan/output-snake/github-snake.svg"/>
 </picture><br/>
-<img width="100%" src="assets/collage/mosaic6-v16.webp" alt=""/><br/>
+<img width="100%" src="assets/collage/mosaic6-v17.webp" alt=""/><br/>
 <table width="100%" cellspacing="0" cellpadding="0" border="0">
 <tr>
 <td width="49%" valign="middle"><img width="100%" src="https://github-readme-stats-two-beta-28.vercel.app/api?username=WwwNagarAryan&show_icons=true&theme=tokyonight&bg_color=000000&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true"/></td>
