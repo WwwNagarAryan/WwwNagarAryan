@@ -298,7 +298,5 @@ project("kuberis", "Kuberis", "Live", "An AI business intelligence agent. Give i
 broke()
 skills()
 path_()
-button("btn-portfolio", "Enter the portfolio", True)
 button("btn-linkedin", "LinkedIn")
 button("btn-email", "Email")
-button("btn-resume", "Résumé")
