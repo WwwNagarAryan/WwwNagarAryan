@@ -5,7 +5,9 @@
 <a href="https://www.linkedin.com/in/aryan-nagar-aa870a290/"><img height="42" src="assets/panels/btn-linkedin.svg" alt="LinkedIn"/></a>
 <a href="mailto:nagar.aaryan04@gmail.com"><img height="42" src="assets/panels/btn-email.svg" alt="Email"/></a>
 
-<img width="100%" src="assets/collage/mosaicA-v20.webp" alt=""/><br/>
+<img width="100%" src="assets/collage/mosaicA-v21.webp" alt=""/><br/>
+<img width="100%" src="profile-3d-contrib/profile-space.svg" alt="My GitHub contributions over the last year, as a 3D landscape"/><br/>
+<img width="100%" src="assets/collage/mosaicA2-v1.webp" alt=""/><br/>
 <img width="100%" src="assets/collage/mosaicF-v15.webp" alt=""/><br/>
 <img width="100%" src="assets/collage/banner-wide-v9.jpg" alt=""/><br/>
 <img width="100%" src="assets/panels/about.svg" alt="Show your working. Most of what I build has to be trusted by someone who did not train it. They should be able to see why it said what it said. Final-year Computer Science undergraduate in Jaipur, working on explainable machine learning and agentic AI."/><br/>
@@ -34,7 +36,6 @@
 
 <a href="https://kuberis-ai-business-intelligence-agent.onrender.com/"><b>Try Kuberis</b></a> &nbsp;·&nbsp; <a href="https://github.com/WwwNagarAryan/Kuberis-AI-Business-Intelligence-Agent">Source</a>
 
-<img width="100%" src="profile-3d-contrib/profile-space.svg" alt="My GitHub contributions over the last year, as a 3D landscape"/><br/>
 <img width="100%" src="assets/collage/mosaic5-v15.webp" alt=""/><br/>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WwwNagarAryan/WwwNagarAryan/output-snake/github-snake-dark.svg"/>
