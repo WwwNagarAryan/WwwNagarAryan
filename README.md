@@ -1,11 +1,10 @@
 <div align="center">
 
-<img width="100%" src="assets/film/hero.webp" alt="Aryan Nagar, ML & Agentic AI Engineer. I build machine learning that shows its working, and AI agents that see a task through to the end."/>
+<img width="100%" src="assets/collage/top-banner.jpg" alt="SPQR. Aut viam inveniam aut faciam: I will either find a way or make one."/>
 
 <a href="https://www.linkedin.com/in/aryan-nagar-aa870a290/"><img height="42" src="assets/panels/btn-linkedin.svg" alt="LinkedIn"/></a>
 <a href="mailto:nagar.aaryan04@gmail.com"><img height="42" src="assets/panels/btn-email.svg" alt="Email"/></a>
 
-<img width="100%" src="assets/collage/top-v7.jpg" alt=""/><br/>
 <img width="100%" src="assets/collage/mosaicA-v19.webp" alt=""/><br/>
 <img width="100%" src="assets/collage/mosaicF-v14.webp" alt=""/><br/>
 <img width="100%" src="assets/collage/banner-wide-v9.jpg" alt=""/><br/>
