@@ -1,9 +1,11 @@
 <div align="center">
 
-<img width="100%" src="assets/collage/top-banner.jpg" alt="SPQR. Aut viam inveniam aut faciam: I will either find a way or make one."/>
+<img width="100%" src="assets/film/hero.webp" alt="Aryan Nagar, ML & Agentic AI Engineer. I build machine learning that shows its working, and AI agents that see a task through to the end."/>
 
 <a href="https://www.linkedin.com/in/aryan-nagar-aa870a290/"><img height="42" src="assets/panels/btn-linkedin.svg" alt="LinkedIn"/></a>
 <a href="mailto:nagar.aaryan04@gmail.com"><img height="42" src="assets/panels/btn-email.svg" alt="Email"/></a>
+
+<img width="100%" src="assets/collage/top-banner.jpg" alt="SPQR. Aut viam inveniam aut faciam: I will either find a way or make one."/>
 
 <img width="100%" src="assets/collage/mosaicA-v20.webp" alt=""/><br/>
 <img width="100%" src="assets/collage/mosaicF-v15.webp" alt=""/><br/>
