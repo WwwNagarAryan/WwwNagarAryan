@@ -21,7 +21,7 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake-dark.svg?color_snake=#ff5f5f&color_dots=#17181d,#3b4a68,#5f55c8,#8f7bff,#e6dcff
 
       # Own branch: other graph workflows force-replace their target branch.
       - name: Push SVGs to the output-snake branch
